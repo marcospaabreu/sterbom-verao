@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffd52b">
+  <meta name="description" content="O verão tem sabor. Uma experiência de design independente inspirada na Ster Bom, marca que nasceu em Natal.">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Ster Bom — O verão tem sabor</title>
+  <link rel="icon" href="assets/logo-sterbom.png" type="image/png">
+  <link rel="preload" href="assets/hero-cone.png" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div class="page-progress" aria-hidden="true"><span></span></div>
+  <header class="site-header" id="header">
+    <a class="brand" href="#inicio" aria-label="Ster Bom — início"><img src="assets/logo-grupo.png" width="170" height="56" alt="Grupo Ster Bom"></a>
+    <nav class="desktop-nav" aria-label="Menu principal">
+      <a href="#sabores">Nossos sabores</a><a href="#historia">Nossa história</a><a href="#encontrar">Onde encontrar</a>
+    </nav>
+    <div class="header-actions"><button class="experience-button" type="button" data-start-tour><span class="play-icon" aria-hidden="true"></span>Ver experiência</button><button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button></div>
+  </header>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Menu para celular" hidden><a href="#sabores">Nossos sabores</a><a href="#historia">Nossa história</a><a href="#encontrar">Onde encontrar</a></nav>
+  <main id="conteudo">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-inner wrap">
+        <div class="hero-copy">
+          <p class="eyebrow hero-enter">DIRETO DO SOL DO NORDESTE</p>
+          <h1 id="hero-title" class="hero-title"><span class="hero-line">O VERÃO</span><span class="hero-line">TEM <span class="mini-sun" aria-hidden="true">✳</span></span><span class="hero-line flavor-word">SABOR.</span></h1>
+          <p class="hero-description hero-enter">Um pouco de sol. Uma pausa gostosa.<br>E aquele sabor que faz o dia ficar bom.</p>
+          <div class="hero-cta hero-enter"><a class="button button-blue magnetic" href="#descobrir">Encontre seu favorito<span class="button-spark" aria-hidden="true">✳</span></a><span class="hero-origin">Nascida em Natal.<br>Feita para espalhar sorrisos.</span></div>
+        </div>
+        <div class="hero-art" aria-label="Composição ilustrativa de sorvete na casquinha">
+          <div class="hero-orbit orbit-one" aria-hidden="true"></div><div class="hero-orbit orbit-two" aria-hidden="true"></div>
+          <span class="hero-big-word" aria-hidden="true">BOM!</span>
+          <div class="hero-image-wrap" data-parallax="15"><img class="hero-cone" src="assets/hero-cone.png" alt="Composição ilustrativa de sorvete de morango e baunilha em casquinha" width="1024" height="1536" fetchpriority="high"></div>
+          <div class="round-stamp" aria-hidden="true"><svg viewBox="0 0 150 150"><defs><path id="circle-text" d="M75,75 m-55,0 a55,55 0 1,1 110,0 a55,55 0 1,1 -110,0"/></defs><text><textPath href="#circle-text" textLength="344">DIAS DE SOL • MOMENTOS BONS • </textPath></text></svg><span>☀</span></div>
+          <span class="art-spark spark-one" aria-hidden="true">✳</span><span class="art-spark spark-two" aria-hidden="true">✦</span>
+          <div class="hero-note"><span class="note-line" aria-hidden="true"></span>Felicidade<br>em cada pedacinho.</div>
+        </div>
+      </div>
+      <div class="hero-bottom wrap"><span>FEITO PARA APROVEITAR O AGORA</span><a href="#descobrir">Role e descubra <span class="scroll-capsule" aria-hidden="true"><i></i></span></a><span>NATAL, RN · DESDE 1991</span></div>
+    </section>
+    <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>É BOM. É STER BOM.</span><b>✳</b><span>MAIS SABOR PARA O SEU DIA</span><b>✳</b><span>É BOM. É STER BOM.</span><b>✳</b><span>MAIS SABOR PARA O SEU DIA</span><b>✳</b></div></div>
+    <section class="discovery section-pad" id="descobrir" aria-labelledby="discovery-title">
+      <div class="wrap discovery-grid">
+        <div class="discovery-copy reveal"><p class="eyebrow">CADA VONTADE, UM FAVORITO</p><h2 id="discovery-title">QUAL É A SUA<br><em>VIBE DE HOJE?</em></h2><p>Tem dia de dividir o pote.<br>Tem dia de querer ele só pra você.<br>Escolha o sabor do seu momento.</p><div class="flavor-tabs" role="tablist" aria-label="Explore um sabor"><button role="tab" id="tab-classico" aria-controls="flavor-panel" aria-selected="true" data-flavor="classico">Clássico</button><button role="tab" id="tab-chocolate" aria-controls="flavor-panel" aria-selected="false" tabindex="-1" data-flavor="chocolate">Chocolatudo</button><button role="tab" id="tab-acai" aria-controls="flavor-panel" aria-selected="false" tabindex="-1" data-flavor="acai">Açaí</button></div><p class="interaction-hint"><span aria-hidden="true">✳</span> Toque em um sabor. Entre no clima.</p></div>
+        <div class="flavor-stage reveal" id="flavor-panel" role="tabpanel" aria-labelledby="tab-classico" tabindex="0">
+          <div class="flavor-stage-top"><span id="flavor-category">SORVETES CLÁSSICOS</span><span class="stage-spark" aria-hidden="true">✳</span></div>
+          <span class="flavor-backdrop" aria-hidden="true" id="flavor-backdrop">TRIO<br>PERFEITO.</span>
+          <div class="flavor-product-wrap"><img id="flavor-image" src="assets/napolitano.png" alt="Sorvete Ster Bom Napolitano, pote de 2 litros" width="590" height="590" loading="lazy"></div>
+          <div class="flavor-stage-bottom" aria-live="polite"><div><span class="small-label" id="flavor-tagline">PARA COMPARTILHAR</span><h3 id="flavor-name">Napolitano</h3></div><button class="round-button" id="flavor-details" aria-label="Conhecer Napolitano"><span aria-hidden="true">+</span></button></div>
+        </div>
+      </div>
+    </section>
+    <section class="catalog section-pad" id="sabores" aria-labelledby="catalog-title">
+      <div class="wrap"><div class="section-heading reveal"><div><p class="eyebrow">O DIFÍCIL É ESCOLHER UM SÓ</p><h2 id="catalog-title">SEU PRÓXIMO<br><em>“HUMMM…”</em></h2></div><p>Dos clássicos de sempre à pausa no meio do dia.<br>Explore alguns sabores do universo Ster Bom.</p></div>
+        <div class="catalog-toolbar reveal"><div class="filters" role="group" aria-label="Filtrar produtos"><button class="active" aria-pressed="true" data-filter="todos">Todos</button><button aria-pressed="false" data-filter="sorvetes">Sorvetes</button><button aria-pressed="false" data-filter="casquinhas">Casquinhas</button><button aria-pressed="false" data-filter="picoles">Picolés</button><button aria-pressed="false" data-filter="acai">Açaí</button></div><span class="catalog-count" aria-live="polite">6 favoritos para descobrir</span></div>
+        <div class="product-grid" id="product-grid"></div>
+        <p class="catalog-footnote">Uma seleção do catálogo. Consulte opções e disponibilidade nos canais oficiais.</p>
+      </div>
+    </section>
+    <section class="story" id="historia" aria-labelledby="story-title">
+      <div class="story-topline wrap"><span>ORGULHO DE SER POTIGUAR</span><span>UMA HISTÓRIA QUE COMEÇOU EM 1991</span></div>
+      <div class="wrap story-grid"><div class="story-copy reveal"><p class="eyebrow">DE NATAL, COM SABOR.</p><h2 id="story-title">A GENTE TEM<br><span>SOL NA ALMA.</span></h2><p>Foi no Alecrim, em Natal, que a história da Ster Bom começou. Do primeiro sorvete a uma família de sabores, a marca cresceu levando um pedacinho do nosso Nordeste para mais momentos.</p><a class="text-link" href="https://sterbom.com.br/" target="_blank" rel="noopener noreferrer">Conheça a marca no site oficial</a></div><div class="story-illustration reveal" aria-hidden="true"><div class="story-sun"></div><span class="story-statement">SAL.<br>SOL.<br>SORVETE.</span><div class="story-waves"><svg viewBox="0 0 600 120" preserveAspectRatio="none"><path d="M-10 50 Q65 -10 140 50 T290 50 T440 50 T590 50 T740 50"/><path d="M-10 80 Q65 20 140 80 T290 80 T440 80 T590 80 T740 80"/><path d="M-10 110 Q65 50 140 110 T290 110 T440 110 T590 110 T740 110"/></svg></div><span class="story-location">5°47′ S · 35°12′ W<br>NATAL, RIO GRANDE DO NORTE</span></div></div>
+      <div class="story-ticker" aria-hidden="true"><span>NORDESTE NO CORAÇÃO. SORVETE NA MÃO. </span><span>NORDESTE NO CORAÇÃO. SORVETE NA MÃO. </span></div>
+    </section>
+    <section class="find-us section-pad" id="encontrar" aria-labelledby="find-title"><div class="wrap find-grid"><div class="find-copy reveal"><p class="eyebrow">BATEU AQUELA VONTADE?</p><h2 id="find-title">UM MOMENTO BOM<br><em>PODE ESTAR PERTO.</em></h2><p>Encontre lojas Sorvetes Finos na região de Natal ou fale com a Ster Bom pelos canais oficiais.</p><div class="find-actions"><a class="button button-blue magnetic" href="https://www.google.com/maps/search/Sorvetes+Finos+Ster+Bom+Natal+RN" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-12A7 7 0 0 0 5 9c0 6 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>Encontrar no mapa</a><a class="text-link" href="https://linktr.ee/sterbomoficial" target="_blank" rel="noopener noreferrer">Canais oficiais</a></div></div><div class="reseller-card reveal"><span class="eyebrow">PARA O SEU NEGÓCIO</span><span class="reseller-spark" aria-hidden="true">✳</span><h3>ESPALHE<br>COISAS BOAS.</h3><p>Leve os produtos Ster Bom para mais pessoas. Conheça os canais de atendimento para revendedores.</p><a class="button button-outline" href="https://sterbom.com.br/revendedor" target="_blank" rel="noopener noreferrer">Quero revender</a></div></div></section>
+  </main>
+  <footer class="footer"><div class="wrap"><div class="footer-top"><a href="#inicio" class="footer-logo" aria-label="Voltar ao início"><img src="assets/logo-sterbom.png" alt="Ster Bom" width="100" height="100" loading="lazy"></a><p>DIAS MAIS LEVES.<br>MOMENTOS MAIS GOSTOSOS.</p><a href="https://www.instagram.com/sterbomoficial/" target="_blank" rel="noopener noreferrer">@sterbomoficial</a></div><div class="footer-big" aria-hidden="true">É BOM DEMAIS.</div><div class="footer-bottom"><p>Conceito independente de design. Este não é o site oficial da Ster Bom.<br>Marcas e produtos pertencem aos seus titulares. Imagem de abertura ilustrativa.</p><div><button id="motion-toggle" type="button" aria-pressed="false">Reduzir movimento</button><button data-start-tour type="button">Modo apresentação</button></div></div></div></footer>
+  <dialog id="product-dialog" class="product-dialog" aria-labelledby="dialog-title"><button class="dialog-close" aria-label="Fechar detalhes">✕</button><div class="dialog-art"><img id="dialog-image" src="assets/napolitano.png" alt="" width="590" height="590"></div><div class="dialog-copy"><p class="eyebrow" id="dialog-category"></p><h2 id="dialog-title"></h2><p id="dialog-description"></p><p class="dialog-note">Imagem e nome do catálogo oficial. Sabores, embalagens e disponibilidade podem variar.</p><a class="button button-blue" href="https://sterbom.com.br/marcas/sorvetes" target="_blank" rel="noopener noreferrer">Consultar catálogo oficial</a></div></dialog>
+  <div class="tour-controls" id="tour-controls" hidden role="region" aria-label="Controles do passeio automático"><div class="tour-progress"><span id="tour-progress"></span></div><span class="tour-label">PASSEIO AUTOMÁTICO</span><span id="tour-time" aria-hidden="true">00:00 / 00:42</span><button id="tour-pause" aria-label="Pausar passeio">Pausar</button><button id="tour-stop" aria-label="Encerrar passeio">Sair</button></div>
+  <div id="announcer" class="sr-only" role="status" aria-live="polite"></div>
+</body>
+</html>

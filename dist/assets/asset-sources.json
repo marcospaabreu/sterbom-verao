@@ -1,0 +1,205 @@
+{
+  "sources": [
+    {
+      "file": "logo-sterbom.png",
+      "title": "Logotipo Ster Bom Sorvetes",
+      "source_url": "https://sterbom.com.br/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBWTA9IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--d32ae74d0dfa31583a62fe70db3ff8bc5a960aff/LOGOS%20-%20SORVETE.png",
+      "source_page": "https://sterbom.com.br/marcas/sorvetes",
+      "width": 255,
+      "height": 255,
+      "mode": "RGB",
+      "has_transparency": false,
+      "alpha_range": null,
+      "bytes": 73512,
+      "downloaded_at": "2026-12-10",
+      "usage": "Official brand asset used in an independent, unofficial portfolio concept. Original file preserved."
+    },
+    {
+      "file": "napolitano.png",
+      "title": "Sorvete Classicos Napolitano 2L",
+      "source_url": "https://sterbom.com.br/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBbDhFIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--cbd512fd78bcb84b3e4e81fc15433932f67aebdf/Sorvete%202L%20-%20Napolitano%20(590x590).png",
+      "source_page": "https://sterbom.com.br/marcas/sorvetes",
+      "width": 590,
+      "height": 590,
+      "mode": "RGBA",
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "bytes": 992777,
+      "downloaded_at": "2026-12-10",
+      "usage": "Official brand asset used in an independent, unofficial portfolio concept. Original file preserved."
+    },
+    {
+      "file": "creme.png",
+      "title": "Sorvete Classicos Creme 2L",
+      "source_url": "https://sterbom.com.br/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBbDBFIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--123d7334417d1768e4ce53e37f18913ef906b062/Sorvete%202L%20-%20Creme%20(590x590).png",
+      "source_page": "https://sterbom.com.br/marcas/sorvetes",
+      "width": 590,
+      "height": 590,
+      "mode": "RGBA",
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "bytes": 1041793,
+      "downloaded_at": "2026-12-10",
+      "usage": "Official brand asset used in an independent, unofficial portfolio concept. Original file preserved."
+    },
+    {
+      "file": "chocolates.png",
+      "title": "Sorvete Classicos 3 Chocolates 2L",
+      "source_url": "https://sterbom.com.br/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBbmtFIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--0d14fab425ba722cfbe2ba7dfc10e8535ae88b7c/Sorvete%202L%20-%203%20Chocolates%20(590x590).png",
+      "source_page": "https://sterbom.com.br/marcas/sorvetes",
+      "width": 410,
+      "height": 410,
+      "mode": "RGBA",
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "bytes": 520426,
+      "downloaded_at": "2026-12-10",
+      "usage": "Official brand asset used in an independent, unofficial portfolio concept. Original file preserved."
+    },
+    {
+      "file": "sterkone.png",
+      "title": "Sterkone Brigadeiro",
+      "source_url": "https://sterbom.com.br/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBajhFIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--ae22e9efaac7c4ed4a1e70eb7d01f9d145fa52bf/STERKONE%20-%20Brigadeiro%20(590x590).png",
+      "source_page": "https://sterbom.com.br/marcas/sorvetes",
+      "width": 590,
+      "height": 590,
+      "mode": "RGBA",
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "bytes": 232153,
+      "downloaded_at": "2026-12-10",
+      "usage": "Official brand asset used in an independent, unofficial portfolio concept. Original file preserved."
+    },
+    {
+      "file": "sundae.png",
+      "title": "Sundae Morango",
+      "source_url": "https://sterbom.com.br/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBanNFIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--42ee166ebdb495d175c5c69ab18e833655d1ca66/Sundae%20-%20Morango%20(590x590).png",
+      "source_page": "https://sterbom.com.br/marcas/sorvetes",
+      "width": 590,
+      "height": 590,
+      "mode": "RGBA",
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "bytes": 1043213,
+      "downloaded_at": "2026-12-10",
+      "usage": "Official brand asset used in an independent, unofficial portfolio concept. Original file preserved."
+    },
+    {
+      "file": "acai.png",
+      "title": "Creme de Acai Tradicional",
+      "source_url": "https://sterbom.com.br/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBc1lIIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--4fb6ca697006e17450c2d7e9f942593b9c16bbb4/Creme%20de%20ac%CC%A7ai%20tradicional.png",
+      "source_page": "https://sterbom.com.br/",
+      "width": 410,
+      "height": 410,
+      "mode": "RGBA",
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "bytes": 154142,
+      "downloaded_at": "2026-12-10",
+      "usage": "Official brand asset used in an independent, unofficial portfolio concept. Original file preserved."
+    },
+    {
+      "file": "sterlapis.png",
+      "title": "Picole Sterlapis Morango 40g",
+      "source_url": "https://sterbom.com.br/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBb01FIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--aa83188fd88b832b7c5f7aec1fa1af69f41ebd9b/STERLA%CC%81PIS%20-%20MORANGO%20(590x590).png",
+      "source_page": "https://sterbom.com.br/marcas/sorvetes",
+      "width": 410,
+      "height": 410,
+      "mode": "RGBA",
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "bytes": 364698,
+      "downloaded_at": "2026-12-10",
+      "usage": "Official brand asset used in an independent, unofficial portfolio concept. Original file preserved."
+    },
+    {
+      "file": "logo-grupo.png",
+      "title": "Logotipo Grupo Ster Bom",
+      "source_url": "https://sterbom.com.br/_nuxt/img/logo-grupo.d2e2927.png",
+      "source_page": "https://sterbom.com.br/",
+      "width": 1606,
+      "height": 522,
+      "mode": "RGBA",
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "bytes": 389719,
+      "downloaded_at": "2026-12-10",
+      "usage": "Official brand asset used in an independent, unofficial portfolio concept. Original file preserved."
+    },
+    {
+      "file": "logo-sorvetes-finos.png",
+      "title": "Logotipo Sorvetes Finos",
+      "source_url": "https://sterbom.com.br/_nuxt/img/logo-sorvetes-finos.b19218f.png",
+      "source_page": "https://sterbom.com.br/",
+      "width": 195,
+      "height": 195,
+      "mode": "RGBA",
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "bytes": 5688,
+      "downloaded_at": "2026-12-10",
+      "usage": "Official brand asset used in an independent, unofficial portfolio concept. Original file preserved."
+    },
+    {
+      "file": "logo-sterbom-favicon.png",
+      "title": "Favicon oficial Ster Bom",
+      "source_url": "https://sterbom.com.br/favicon.png",
+      "source_page": "https://sterbom.com.br/",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "bytes": 4081,
+      "downloaded_at": "2026-12-10",
+      "usage": "Official brand asset used in an independent, unofficial portfolio concept. Original file preserved."
+    },
+    {
+      "file": "freezer-sterbom.png",
+      "title": "Freezer oficial Ster Bom",
+      "source_url": "https://sterbom.com.br/_nuxt/img/freezer.7e35d61.png",
+      "source_page": "https://sterbom.com.br/",
+      "width": 450,
+      "height": 455,
+      "mode": "RGBA",
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "bytes": 94043,
+      "downloaded_at": "2026-12-10",
+      "usage": "Official brand asset used in an independent, unofficial portfolio concept. Original file preserved."
+    }
+  ]
+}

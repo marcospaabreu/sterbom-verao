@@ -3,10 +3,9 @@
   document.documentElement.classList.add('js');
   const $ = (selector, scope = document) => scope.querySelector(selector);
   const $$ = (selector, scope = document) => [...scope.querySelectorAll(selector)];
-  const reducedPreference = matchMedia('(prefers-reduced-motion: reduce)');
   let userReduced = false;
   try { userReduced = localStorage.getItem('sterbom-reduced-motion') === 'true'; } catch {}
-  const reduceMotion = () => userReduced || reducedPreference.matches;
+  const reduceMotion = () => userReduced;
   const products = [
     { id: 'napolitano', name: 'Napolitano', category: 'sorvetes', type: 'SORVETES CLÁSSICOS', meta: 'Clássicos · Pote de 2 litros', image: 'napolitano.png', color: '#f9c5d4', description: 'Um clássico para acompanhar os encontros, a sobremesa de domingo e aquela vontade de uma pausa gostosa. Conheça o Napolitano da linha de sorvetes Ster Bom.' },
     { id: 'chocolates', name: '3 Chocolates', category: 'sorvetes', type: 'SORVETES CLÁSSICOS', meta: 'Clássicos · Pote de 2 litros', image: 'chocolates.png', color: '#e7d3c0', description: 'Para quem sempre escolhe chocolate. O 3 Chocolates faz parte da linha de sorvetes clássicos da Ster Bom e é um convite para deixar a sobremesa ainda mais gostosa.' },
@@ -117,7 +116,6 @@
   }
   applyMotion();
   $('#motion-toggle').addEventListener('click', () => { userReduced = !userReduced; try { localStorage.setItem('sterbom-reduced-motion', String(userReduced)); } catch {} applyMotion(); });
-  reducedPreference.addEventListener('change', applyMotion);
   const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
   if (finePointer.matches) {
     const art = $('.hero-art');

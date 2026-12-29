@@ -126,7 +126,7 @@
     art.addEventListener('pointermove', event => {
       if (reduceMotion()) return;
       cancelAnimationFrame(parallaxFrame);
-      parallaxFrame = requestAnimationFrame(() => { const box = art.getBoundingClientRect(); const x = (event.clientX - box.left - box.width / 2) / box.width; const y = (event.clientY - box.top - box.height / 2) / box.height; heroImage.style.transform = `translate(${x * 30}px,${y * 20}px) rotate(${x * 5}deg)`; });
+      parallaxFrame = requestAnimationFrame(() => { const box = art.getBoundingClientRect(); const x = (event.clientX - box.left - box.width / 2) / box.width; const y = (event.clientY - box.top - box.height / 2) / box.height; heroImage.style.transform = `perspective(1200px) translate3d(${x * 30}px,${y * 20}px,24px) rotateX(${-y * 12}deg) rotateY(${x * 14}deg) rotateZ(${x * 5}deg)`; });
     });
     art.addEventListener('pointerleave', () => { cancelAnimationFrame(parallaxFrame); heroImage.style.transform = ''; });
     $$('.magnetic').forEach(button => { button.addEventListener('pointermove', event => { if (reduceMotion()) return; const box = button.getBoundingClientRect(); button.style.transform = `translate(${(event.clientX - box.left - box.width / 2) * .09}px,${(event.clientY - box.top - box.height / 2) * .12}px)`; }); button.addEventListener('pointerleave', () => { button.style.transform = ''; }); });

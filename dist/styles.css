@@ -151,3 +151,28 @@ html.reduce-motion{scroll-behavior:auto}.reduce-motion *,.reduce-motion *:before
   0%, 100% { transform: perspective(1200px) rotateY(-12deg) rotateZ(-5deg); }
   50% { transform: perspective(1200px) rotateY(13deg) rotateZ(3deg); }
 }
+
+
+.summer-intro { display: none; }
+.loading-summer .summer-intro {
+  position: absolute;
+  inset: 0;
+  z-index: 8;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 16px;
+  background: inherit;
+  font-size: 11px;
+  letter-spacing: .18em;
+  font-weight: 700;
+  pointer-events: none;
+  animation: summer-loading 2s ease-in-out both;
+}
+.summer-intro img { width: min(65vw, 370px); }
+@keyframes summer-loading {
+  0%, 78% { opacity: 1; }
+  100% { opacity: 0; }
+}
+.loading-summer .hero-inner { visibility: hidden; }
+.loading-summer .hero-inner * { animation-play-state: paused; }

@@ -173,3 +173,20 @@
   window.addEventListener('keydown', event => { if (tour && ['PageDown','PageUp','Home','End','ArrowDown','ArrowUp'].includes(event.key)) stopTour(); });
   document.addEventListener('visibilitychange', () => { if (document.hidden && tour && !tour.paused) $('#tour-pause').click(); });
 })();
+
+
+(() => {
+  const root = document.documentElement;
+  const intro = document.querySelector('.summer-intro');
+  if (location.hash || scrollY || root.classList.contains('reduce-motion')) return;
+
+  function finishIntro() {
+    root.classList.remove('loading-summer');
+    intro.removeEventListener('animationend', finishIntro);
+  }
+  root.classList.add('loading-summer');
+  intro.addEventListener('animationend', finishIntro);
+  window.setTimeout(finishIntro, 2100);
+  window.addEventListener('scroll', finishIntro, { once: true, passive: true });
+  document.querySelector('[data-start-tour]').addEventListener('click', finishIntro, { once: true });
+})();

@@ -190,3 +190,24 @@
   window.addEventListener('scroll', finishIntro, { once: true, passive: true });
   document.querySelector('[data-start-tour]').addEventListener('click', finishIntro, { once: true });
 })();
+
+(() => {
+  const finale = document.querySelector('.footer-big');
+  const words = finale.textContent.trim().split(/\s+/);
+  finale.replaceChildren(...words.map((word, index) => {
+    const span = document.createElement('span');
+    span.textContent = word;
+    span.style.setProperty('--delay', index * 95 + 'ms');
+    return span;
+  }).flatMap((span, index) => index ? [' ', span] : [span]));
+  const entrance = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('on-stage');
+        entrance.unobserve(entry.target);
+      }
+    }
+  }, {threshold: .12});
+  document.querySelectorAll('.story-illustration, .footer-maker, .footer-big, .reseller-card')
+    .forEach(element => entrance.observe(element));
+})();

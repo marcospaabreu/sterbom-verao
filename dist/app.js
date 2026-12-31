@@ -202,12 +202,13 @@
   }).flatMap((span, index) => index ? [' ', span] : [span]));
   const entrance = new IntersectionObserver(entries => {
     for (const entry of entries) {
-      if (entry.isIntersecting) {
+      if (entry.intersectionRatio >= .12) {
         entry.target.classList.add('on-stage');
-        entrance.unobserve(entry.target);
+      } else if (!entry.isIntersecting) {
+        entry.target.classList.remove('on-stage');
       }
     }
-  }, {threshold: .12});
+  }, {threshold: [0, .12]});
   document.querySelectorAll('.story-illustration, .footer-maker, .footer-big, .reseller-card')
     .forEach(element => entrance.observe(element));
 })();

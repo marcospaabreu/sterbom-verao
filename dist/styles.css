@@ -142,16 +142,45 @@ html.reduce-motion{scroll-behavior:auto}.reduce-motion *,.reduce-motion *:before
   .sprinkles { inset: 0 12% 0 4%; }
 }
 
-/* A ponta da casquinha funciona como apoio para o balanço. */
+/* A ponta fica no fundo enquanto as bolas avançam em perspectiva. */
+.hero-image-wrap {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  height: 96%;
+  width: 100%;
+}
 .hero-cone {
-  transform-origin: 48% 77%;
+  transform-origin: 48% 84%;
+  filter: contrast(1.045) saturate(1.04) drop-shadow(2px 5px 3px #6a21312e);
   animation: sorvete-balanco 7s ease-in-out infinite;
 }
-@keyframes sorvete-balanco {
-  0%, 100% { transform: perspective(1200px) rotateY(-12deg) rotateZ(-5deg); }
-  50% { transform: perspective(1200px) rotateY(13deg) rotateZ(3deg); }
+.hero-art::before {
+  content: '';
+  grid-area: 1 / 1;
+  position: absolute;
+  inset: 12% 12% 4% 18%;
+  background: url('assets/hero-cone.png') center / contain no-repeat;
+  filter: brightness(0) blur(19px);
+  opacity: .18;
+  pointer-events: none;
+  animation: sombra-casquinha 7s ease-in-out infinite;
 }
-
+@keyframes sombra-casquinha {
+  0%, 100% { transform: translate(6%, 5%) scale(.96); opacity: .18; }
+  50% { transform: translate(1%, 10%) scale(.88); opacity: .11; }
+}
+@keyframes sorvete-balanco {
+  0%, 100% { transform: perspective(1450px) rotateX(-7deg) rotateY(-8deg) rotateZ(-4deg); }
+  50% { transform: perspective(1450px) rotateX(-17deg) rotateY(9deg) rotateZ(2deg) scale(1.045); }
+}
+@media (max-width: 800px) {
+  .hero-art .hero-image-wrap { height: 96%; width: 118%; left: -9%; right: auto; }
+  .hero-art .round-stamp { right: 0; top: 0; }
+}
+@media (max-width: 560px) {
+  .hero-art .round-stamp { right: 16%; top: -6%; }
+}
 
 .summer-intro { display: none; }
 .loading-summer .summer-intro {
